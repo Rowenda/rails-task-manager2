@@ -13,3 +13,19 @@
  *= require_tree .
  *= require_self
  */
+.list {
+  display: flex;
+  flex-direction: column;
+  margin: 2vw;
+}
+
+.list-element {
+  margin-top: 1vh;
+}
+
+#creation-button {
+  border-radius: 25% 10%;
+  background-color: blueviolet;
+  margin-left: 2vw;
+  padding: 0.6em
+}
